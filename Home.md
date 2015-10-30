@@ -60,7 +60,7 @@ Notes:
 
 ### Research Approach 
 
-![Research Approach](StudyDocuments/NCI_Systematic_Review_Key_Questions_Final_Table.jpg)
+![Research Approach](https://github.com/benjamin-chan/AEAfterBreastCaACT/blob/master/StudyDocuments/NCI_Systematic_Review_Key_Questions_Final_Table.jpg)
 
 
 ## Meeting notes
