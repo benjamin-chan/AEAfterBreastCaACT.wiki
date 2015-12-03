@@ -33,9 +33,3 @@ This project will take maximal advantage of existing data to advance knowledge o
 15.	 Fu R, Gartlehner G, Grant M, et al. Conducting quantitative synthesis when comparing medical interventions: AHRQ and the effective health care program. J Clin Epidemiol. Apr 6 2011.
 16.	Swain SM, Jeong JH, Geyer CE, Jr., Costantino JP, Pajon ER, Fehrenbacher L et al. Longer Therapy, Iatrogenic Amenorrhea, and Survival in Early Breast Cancer. N Engl J Med 2010; 362(22):2053-2065
 17.	Ganz PA, Land SR, Geyer CE, Cecchini RS, Costantino JP, Pajon ER et al. Menstrual History and Quality-of-Life Outcomes in Women With Node-Positive Breast Cancer Treated With Adjuvant Therapy on the NSABP B-30 Trial. J Clin Oncol 2011; 29(9):1110-1116.
-
-
-## Meeting notes
-
-Meeting notes are kept in [Evernote](https://www.evernote.com) with the tag `AEAfterBreastCaACT`.
-
