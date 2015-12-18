@@ -2,24 +2,102 @@
 
 Standardized mean differences (SMD) between pre-treatment and 12+ month post-treatment cognitive impairment measures is modeled with a multilevel mixed effects model.
 Cognitive domain is modeled as a fixed effect, with one effect size for each of the 8 domains.
-In our meta-analysis, we have multiple SMDs from each study (one for each cognitive test reported).
-Instead of modeling the random effect as a single parameter (as we would if we only had one SMD per study),
-we partition the random effect into variance components for SMD and for study.
+In our meta-analysis, we have multiple SMDs from each study
+(one for each cognitive test reported).
+Instead of modeling the random effect as a single parameter
+(as we would if we only had one observed SMD per study),
+we partition the random effect into variance components for observed SMD *i* and for study.
 The two variance components allow for the computation of an intraclass correlation.
 In addition, study-level mean age is included as a covariate.
 Age is centered around a mean of 50.7.
 
 Mathematically, the model is represented as
 
-$$
-y = \sum_{i=1}^\text{# of domains} \beta_i + \gamma_\text{age} + \sigma_\text{test} + \sigma_\text{study}
-$$
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>y</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>=</mo>
+  <munder>
+    <mo>&#x2211;<!-- ??? --></mo>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>j</mi>
+      <mo>=</mo>
+      <mn>1</mn>
+    </mrow>
+  </munder>
+  <msub>
+    <mi>&#x03B2;<!-- ?? --></mi>
+    <mi>j</mi>
+  </msub>
+  <msub>
+    <mi>x</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mo>,</mo>
+      <mtext>domain&#xA0;</mtext>
+      <mi>j</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03B3;<!-- ?? --></mi>
+    <mtext>age</mtext>
+  </msub>
+  <msub>
+    <mi>x</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mo>,</mo>
+      <mtext>age</mtext>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03C3;<!-- ?? --></mi>
+    <mi>i</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03C3;<!-- ?? --></mi>
+    <mtext>study</mtext>
+  </msub>
+</math>
 
 A second model to estimate a global SMD is
 
-$$
-y = \beta + \gamma_\text{age} + \sigma_\text{test} + \sigma_\text{study}
-$$
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>y</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>=</mo>
+  <mi>&#x03B2;<!-- ?? --></mi>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03B3;<!-- ?? --></mi>
+    <mtext>age</mtext>
+  </msub>
+  <msub>
+    <mi>x</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mo>,</mo>
+      <mtext>age</mtext>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03C3;<!-- ?? --></mi>
+    <mi>i</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03C3;<!-- ?? --></mi>
+    <mtext>study</mtext>
+  </msub>
+</math>
 
 Models were estimated using the `rma.mv()` function from the `metafor` package for R.
 
@@ -53,3 +131,9 @@ citation("metafor")
 An additional reference is
 
 [Konstantopoulos, S. (2011)](http://onlinelibrary.wiley.com/doi/10.1002/jrsm.35/abstract), Fixed effects and variance components estimation in three-level meta-analysis. *Res. Synth. Method*, 2: 61-76. doi: 10.1002/jrsm.35
+
+## Results
+
+* Table of [pooled domain effects](https://github.com/benjamin-chan/AEAfterBreastCaACT/tree/master/CognitiveImpairment#pooled-domain-effects)
+* [Forest plot](https://github.com/benjamin-chan/AEAfterBreastCaACT/blob/master/CognitiveImpairment/Output/forest.png)
+* [Funnel plot](https://github.com/benjamin-chan/AEAfterBreastCaACT/tree/master/CognitiveImpairment#plot-to-assess-publication-bias)
