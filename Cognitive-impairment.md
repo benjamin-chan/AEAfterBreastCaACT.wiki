@@ -136,4 +136,4 @@ An additional reference is
 
 * Table of [pooled domain effects](https://github.com/benjamin-chan/AEAfterBreastCaACT/tree/master/CognitiveImpairment#pooled-domain-effects)
 * [Forest plot](https://github.com/benjamin-chan/AEAfterBreastCaACT/blob/master/CognitiveImpairment/Output/forest.png)
-* [Funnel plot](https://github.com/benjamin-chan/AEAfterBreastCaACT/tree/master/CognitiveImpairment#plot-to-assess-publication-bias)
+* [Funnel plot](https://github.com/benjamin-chan/AEAfterBreastCaACT/blob/master/CognitiveImpairment/Output/funnel.png)
