@@ -1,16 +1,12 @@
 # Meta-analysis
 
-Standardized mean differences between pre-treatment and 12+ month post-treatment cognitive impairment measures is modeled with a multilevel mixed effects model.
+Standardized mean differences (SMD) between pre-treatment and 12+ month post-treatment cognitive impairment measures is modeled with a multilevel mixed effects model.
 Cognitive domain is modeled as a fixed effect, with one effect size for each of the 8 domains.
-
-In our study, we have multiple measurements within cognitive domain.
-So, data points are correlated within study.
-
-Variance components for cognitive test and for study are included in the model.
-The variance component for cognitive test assumes each test is drawn from a large population of tests.
-The variance component for study models the correlation of test results within each study.
-
-In addition, study-level mean age is included as a moderator.
+In our meta-analysis, we have multiple SMDs from each study (one for each cognitive test reported).
+Instead of modeling the random effect as a single parameter (as we would if we only had one SMD per study),
+we partition the random effect into variance components for SMD and for study.
+The two variance components allow for the computation of an intraclass correlation.
+In addition, study-level mean age is included as a covariate.
 Age is centered around a mean of 50.7.
 
 Mathematically, the model is represented as
@@ -19,7 +15,7 @@ $$
 y = \sum_{i=1}^\text{# of domains} \beta_i + \gamma_\text{age} + \sigma_\text{test} + \sigma_\text{study}
 $$
 
-A model to estimate a global effect is
+A second model to estimate a global SMD is
 
 $$
 y = \beta + \gamma_\text{age} + \sigma_\text{test} + \sigma_\text{study}
