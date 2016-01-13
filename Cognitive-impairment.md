@@ -9,7 +9,7 @@ Instead of modeling the random effect as a single parameter
 we partition the random effect into variance components for observed SMD *i* and for study.
 The two variance components allow for the computation of an intraclass correlation.
 In addition, study-level mean age is included as a covariate.
-Age is centered around a mean of 50.7.
+Age is centered around a mean of 50.9.
 
 Mathematically, the model is represented as
 
