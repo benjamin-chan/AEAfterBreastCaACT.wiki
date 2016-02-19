@@ -8,8 +8,12 @@ Instead of modeling the random effect as a single parameter
 (as we would if we only had one observed SMD per study),
 we partition the random effect into variance components for observed SMD *i* and for study.
 The two variance components allow for the computation of an intraclass correlation.
-In addition, study-level mean age is included as a covariate.
-Age is centered around a mean of 50.9.
+In addition, study-level mean age and years of education are included as covariates.
+
+* Age is centered around a mean of 50.9.
+* Education is centered around a mean of 14.5.
+
+Therefore, the main effects from the models with these covariates are the estimates at the covariate means.
 
 Mathematically, the model is represented as
 
@@ -55,6 +59,19 @@ Mathematically, the model is represented as
   </msub>
   <mo>+</mo>
   <msub>
+    <mi>&#x03B3;<!-- ?? --></mi>
+    <mtext>education</mtext>
+  </msub>
+  <msub>
+    <mi>x</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mo>,</mo>
+      <mtext>education</mtext>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
     <mi>&#x03C3;<!-- ?? --></mi>
     <mi>i</mi>
   </msub>
@@ -85,6 +102,19 @@ A second model to estimate a global SMD is
       <mi>i</mi>
       <mo>,</mo>
       <mtext>age</mtext>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>&#x03B3;<!-- ?? --></mi>
+    <mtext>education</mtext>
+  </msub>
+  <msub>
+    <mi>x</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mo>,</mo>
+      <mtext>education</mtext>
     </mrow>
   </msub>
   <mo>+</mo>
